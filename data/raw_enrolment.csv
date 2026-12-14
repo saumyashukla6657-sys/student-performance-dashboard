@@ -1,0 +1,379 @@
+enrolment_id,student_id,student_name,program,cohort_year,course_code,course_name,department,credits,term,attempt_no,enrolment_status
+ENR0001,STU1044,Aarav Patel,B.Ed Learning Tech,2024,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0002,STU1042,Meera Mehta,BBA HR Analytics,2024,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0003,STU1059,Ananya Verma,B.Ed Learning Tech,2025,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Withdrawn
+ENR0004,STU1007,Priya Iyer,B.Ed Learning Tech,2025,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0005,STU1004,Meera Nair,B.Sc Data Science,2024,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0006,STU1026,Priya Rao,BBA HR Analytics,2025,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Withdrawn
+ENR0007,STU1047,Arjun Gupta,BBA HR Analytics,2025,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0008,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0009,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0010,STU1057,Priya Kapoor,B.Sc Data Science,2025,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0011,STU1016,Vikram Verma,B.Sc Data Science,2024,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0012,STU1013,Kabir Verma,B.Ed Learning Tech,2025,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,2,Active
+ENR0013,STU1049,Diya Singh,BBA HR Analytics,2025,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0014,STU1035,Arjun Sharma,B.Ed Learning Tech,2024,CS101,Intro to Python Programming,Computer Science,4,2025-Fall,1,Active
+ENR0015,STU1037,Ananya Singh,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Withdrawn
+ENR0016,STU1034,Meera Iyer,B.Ed Learning Tech,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0017,STU1021,Rohan Iyer,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0018,STU1017,Kabir Singh,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0019,STU1014,Siddharth Joshi,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0020,STU1043,Ananya Mehta,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0021,STU1046,Arjun Gupta,B.Sc Data Science,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0022,STU1058,Priya Iyer,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0023,STU1016,Vikram Verma,B.Sc Data Science,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0024,STU1057,Priya Kapoor,B.Sc Data Science,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Withdrawn
+ENR0025,STU1026,Priya Rao,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0026,STU1009,Neha Singh,B.Sc Data Science,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,2,Active
+ENR0027,STU1055,Ananya Sharma,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0028,STU1042,Meera Mehta,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0029,STU1020,Meera Rao,B.Sc Data Science,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0030,STU1030,Neha Patel,B.Sc Data Science,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0031,STU1053,Meera Patel,B.Sc Data Science,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0032,STU1005,Ananya Patel,B.Sc Data Science,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2025-Fall,1,Active
+ENR0033,STU1056,Arjun Patel,BBA HR Analytics,2025,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,2,Active
+ENR0034,STU1011,Ananya Mehta,BBA HR Analytics,2025,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Withdrawn
+ENR0035,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0036,STU1058,Priya Iyer,BBA HR Analytics,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0037,STU1012,Aarav Kulkarni,BBA HR Analytics,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0038,STU1027,Siddharth Iyer,B.Sc Data Science,2025,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0039,STU1002,Priya Patel,B.Sc Data Science,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Withdrawn
+ENR0040,STU1060,Neha Nair,BBA HR Analytics,2025,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0041,STU1048,Priya Kapoor,B.Ed Learning Tech,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0042,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0043,STU1055,Ananya Sharma,BBA HR Analytics,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0044,STU1043,Ananya Mehta,BBA HR Analytics,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0045,STU1057,Priya Kapoor,B.Sc Data Science,2025,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0046,STU1016,Vikram Verma,B.Sc Data Science,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0047,STU1018,Rohan Mehta,BBA HR Analytics,2024,CS310,Data Visualization & BI,Computer Science,3,2025-Fall,1,Active
+ENR0048,STU1027,Siddharth Iyer,B.Sc Data Science,2025,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0049,STU1043,Ananya Mehta,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0050,STU1025,Ananya Patel,B.Ed Learning Tech,2025,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0051,STU1044,Aarav Patel,B.Ed Learning Tech,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0052,STU1048,Priya Kapoor,B.Ed Learning Tech,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0053,STU1012,Aarav Kulkarni,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0054,STU1040,Siddharth Singh,B.Ed Learning Tech,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0055,STU1037,Ananya Singh,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0056,STU1020,Meera Rao,B.Sc Data Science,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0057,STU1026,Priya Rao,BBA HR Analytics,2025,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0058,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0059,STU1001,Siddharth Verma,B.Sc Data Science,2025,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0060,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0061,STU1019,Siddharth Singh,B.Ed Learning Tech,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0062,STU1014,Siddharth Joshi,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2025-Fall,1,Active
+ENR0063,STU1050,Ishita Kapoor,BBA HR Analytics,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,2,Active
+ENR0064,STU1060,Neha Nair,BBA HR Analytics,2025,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0065,STU1034,Meera Iyer,B.Ed Learning Tech,2025,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Withdrawn
+ENR0066,STU1032,Siddharth Gupta,B.Ed Learning Tech,2025,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0067,STU1041,Rohan Mehta,B.Sc Data Science,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0068,STU1016,Vikram Verma,B.Sc Data Science,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0069,STU1018,Rohan Mehta,BBA HR Analytics,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0070,STU1029,Diya Joshi,BBA HR Analytics,2025,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0071,STU1005,Ananya Patel,B.Sc Data Science,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0072,STU1046,Arjun Gupta,B.Sc Data Science,2025,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0073,STU1019,Siddharth Singh,B.Ed Learning Tech,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0074,STU1055,Ananya Sharma,BBA HR Analytics,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0075,STU1054,Diya Rao,B.Sc Data Science,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0076,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0077,STU1021,Rohan Iyer,BBA HR Analytics,2025,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Withdrawn
+ENR0078,STU1035,Arjun Sharma,B.Ed Learning Tech,2024,MATH201,Probability & Statistics,Mathematics,3,2025-Fall,1,Active
+ENR0079,STU1049,Diya Singh,BBA HR Analytics,2025,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0080,STU1002,Priya Patel,B.Sc Data Science,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0081,STU1016,Vikram Verma,B.Sc Data Science,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0082,STU1013,Kabir Verma,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0083,STU1054,Diya Rao,B.Sc Data Science,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0084,STU1059,Ananya Verma,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0085,STU1040,Siddharth Singh,B.Ed Learning Tech,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0086,STU1010,Neha Verma,B.Sc Data Science,2025,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0087,STU1058,Priya Iyer,BBA HR Analytics,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0088,STU1009,Neha Singh,B.Sc Data Science,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0089,STU1031,Ananya Sharma,B.Sc Data Science,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0090,STU1043,Ananya Mehta,BBA HR Analytics,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0091,STU1008,Aarav Gupta,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0092,STU1037,Ananya Singh,BBA HR Analytics,2024,HR105,Organizational Behavior,HR & Education,3,2025-Fall,1,Active
+ENR0093,STU1002,Priya Patel,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Withdrawn
+ENR0094,STU1032,Siddharth Gupta,B.Ed Learning Tech,2025,HR210,Training & Development,HR & Education,3,2025-Fall,2,Active
+ENR0095,STU1055,Ananya Sharma,BBA HR Analytics,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0096,STU1021,Rohan Iyer,BBA HR Analytics,2025,HR210,Training & Development,HR & Education,3,2025-Fall,2,Active
+ENR0097,STU1012,Aarav Kulkarni,BBA HR Analytics,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0098,STU1059,Ananya Verma,B.Ed Learning Tech,2025,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0099,STU1014,Siddharth Joshi,BBA HR Analytics,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0100,STU1023,Siddharth Mehta,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0101,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0102,STU1017,Kabir Singh,BBA HR Analytics,2025,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0103,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0104,STU1018,Rohan Mehta,BBA HR Analytics,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0105,STU1039,Arjun Gupta,B.Ed Learning Tech,2024,HR210,Training & Development,HR & Education,3,2025-Fall,2,Active
+ENR0106,STU1045,Ananya Kulkarni,BBA HR Analytics,2024,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0107,STU1049,Diya Singh,BBA HR Analytics,2025,HR210,Training & Development,HR & Education,3,2025-Fall,1,Withdrawn
+ENR0108,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,HR210,Training & Development,HR & Education,3,2025-Fall,1,Active
+ENR0109,STU1037,Ananya Singh,BBA HR Analytics,2024,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0110,STU1041,Rohan Mehta,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0111,STU1044,Aarav Patel,B.Ed Learning Tech,2024,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0112,STU1004,Meera Nair,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0113,STU1010,Neha Verma,B.Sc Data Science,2025,EDU102,Educational Psychology,HR & Education,3,2025-Fall,2,Active
+ENR0114,STU1056,Arjun Patel,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0115,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0116,STU1060,Neha Nair,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0117,STU1020,Meera Rao,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0118,STU1006,Arjun Patel,B.Ed Learning Tech,2025,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0119,STU1016,Vikram Verma,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0120,STU1008,Aarav Gupta,B.Ed Learning Tech,2025,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0121,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0122,STU1027,Siddharth Iyer,B.Sc Data Science,2025,EDU102,Educational Psychology,HR & Education,3,2025-Fall,1,Active
+ENR0123,STU1038,Ishita Sharma,B.Ed Learning Tech,2025,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0124,STU1002,Priya Patel,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0125,STU1049,Diya Singh,BBA HR Analytics,2025,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0126,STU1044,Aarav Patel,B.Ed Learning Tech,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Withdrawn
+ENR0127,STU1053,Meera Patel,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0128,STU1018,Rohan Mehta,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0129,STU1037,Ananya Singh,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0130,STU1003,Siddharth Kulkarni,B.Ed Learning Tech,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0131,STU1058,Priya Iyer,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0132,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0133,STU1012,Aarav Kulkarni,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0134,STU1031,Ananya Sharma,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0135,STU1034,Meera Iyer,B.Ed Learning Tech,2025,EDU205,Curriculum Design,HR & Education,3,2025-Fall,2,Active
+ENR0136,STU1042,Meera Mehta,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0137,STU1029,Diya Joshi,BBA HR Analytics,2025,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0138,STU1055,Ananya Sharma,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0139,STU1050,Ishita Kapoor,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Withdrawn
+ENR0140,STU1060,Neha Nair,BBA HR Analytics,2025,EDU205,Curriculum Design,HR & Education,3,2025-Fall,1,Active
+ENR0141,STU1054,Diya Rao,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0142,STU1038,Ishita Sharma,B.Ed Learning Tech,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0143,STU1059,Ananya Verma,B.Ed Learning Tech,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0144,STU1043,Ananya Mehta,BBA HR Analytics,2024,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0145,STU1032,Siddharth Gupta,B.Ed Learning Tech,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0146,STU1010,Neha Verma,B.Sc Data Science,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0147,STU1029,Diya Joshi,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0148,STU1035,Arjun Sharma,B.Ed Learning Tech,2024,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0149,STU1031,Ananya Sharma,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0150,STU1023,Siddharth Mehta,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0151,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0152,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0153,STU1053,Meera Patel,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0154,STU1025,Ananya Patel,B.Ed Learning Tech,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0155,STU1030,Neha Patel,B.Sc Data Science,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0156,STU1021,Rohan Iyer,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2025-Fall,1,Active
+ENR0157,STU1032,Siddharth Gupta,B.Ed Learning Tech,2025,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0158,STU1059,Ananya Verma,B.Ed Learning Tech,2025,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0159,STU1038,Ishita Sharma,B.Ed Learning Tech,2025,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0160,STU1010,Neha Verma,B.Sc Data Science,2025,BUS110,Business Analytics,Management,3,2025-Fall,2,Active
+ENR0161,STU1015,Diya Verma,B.Sc Data Science,2024,BUS110,Business Analytics,Management,3,2025-Fall,1,Withdrawn
+ENR0162,STU1030,Neha Patel,B.Sc Data Science,2025,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0163,STU1041,Rohan Mehta,B.Sc Data Science,2024,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0164,STU1017,Kabir Singh,BBA HR Analytics,2025,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0165,STU1055,Ananya Sharma,BBA HR Analytics,2024,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0166,STU1053,Meera Patel,B.Sc Data Science,2024,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0167,STU1043,Ananya Mehta,BBA HR Analytics,2024,BUS110,Business Analytics,Management,3,2025-Fall,2,Active
+ENR0168,STU1001,Siddharth Verma,B.Sc Data Science,2025,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0169,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0170,STU1019,Siddharth Singh,B.Ed Learning Tech,2024,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0171,STU1044,Aarav Patel,B.Ed Learning Tech,2024,BUS110,Business Analytics,Management,3,2025-Fall,1,Active
+ENR0172,STU1048,Priya Kapoor,B.Ed Learning Tech,2024,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,2,Active
+ENR0173,STU1056,Arjun Patel,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0174,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0175,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0176,STU1008,Aarav Gupta,B.Ed Learning Tech,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0177,STU1030,Neha Patel,B.Sc Data Science,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,2,Active
+ENR0178,STU1005,Ananya Patel,B.Sc Data Science,2024,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0179,STU1010,Neha Verma,B.Sc Data Science,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0180,STU1049,Diya Singh,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0181,STU1015,Diya Verma,B.Sc Data Science,2024,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0182,STU1044,Aarav Patel,B.Ed Learning Tech,2024,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0183,STU1047,Arjun Gupta,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0184,STU1050,Ishita Kapoor,BBA HR Analytics,2024,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0185,STU1026,Priya Rao,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0186,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Active
+ENR0187,STU1024,Aarav Mehta,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2025-Fall,1,Withdrawn
+ENR0188,STU1051,Priya Patel,B.Sc Data Science,2025,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0189,STU1037,Ananya Singh,BBA HR Analytics,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,2,Active
+ENR0190,STU1014,Siddharth Joshi,BBA HR Analytics,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0191,STU1005,Ananya Patel,B.Sc Data Science,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,2,Active
+ENR0192,STU1054,Diya Rao,B.Sc Data Science,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Withdrawn
+ENR0193,STU1049,Diya Singh,BBA HR Analytics,2025,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0194,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0195,STU1058,Priya Iyer,BBA HR Analytics,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0196,STU1038,Ishita Sharma,B.Ed Learning Tech,2025,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0197,STU1053,Meera Patel,B.Sc Data Science,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0198,STU1015,Diya Verma,B.Sc Data Science,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,2,Active
+ENR0199,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0200,STU1010,Neha Verma,B.Sc Data Science,2025,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0201,STU1039,Arjun Gupta,B.Ed Learning Tech,2024,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0202,STU1001,Siddharth Verma,B.Sc Data Science,2025,CS101,Intro to Python Programming,Computer Science,4,2026-Spring,1,Active
+ENR0203,STU1021,Rohan Iyer,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,2,Active
+ENR0204,STU1028,Rohan Patel,B.Ed Learning Tech,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0205,STU1060,Neha Nair,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0206,STU1043,Ananya Mehta,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0207,STU1017,Kabir Singh,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0208,STU1024,Aarav Mehta,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0209,STU1010,Neha Verma,B.Sc Data Science,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0210,STU1044,Aarav Patel,B.Ed Learning Tech,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0211,STU1031,Ananya Sharma,B.Sc Data Science,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0212,STU1005,Ananya Patel,B.Sc Data Science,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0213,STU1006,Arjun Patel,B.Ed Learning Tech,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0214,STU1050,Ishita Kapoor,BBA HR Analytics,2024,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,2,Active
+ENR0215,STU1049,Diya Singh,BBA HR Analytics,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0216,STU1059,Ananya Verma,B.Ed Learning Tech,2025,CS204,Database Systems & PL/SQL,Computer Science,4,2026-Spring,1,Active
+ENR0217,STU1057,Priya Kapoor,B.Sc Data Science,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0218,STU1004,Meera Nair,B.Sc Data Science,2024,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,2,Active
+ENR0219,STU1010,Neha Verma,B.Sc Data Science,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0220,STU1011,Ananya Mehta,BBA HR Analytics,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0221,STU1049,Diya Singh,BBA HR Analytics,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0222,STU1040,Siddharth Singh,B.Ed Learning Tech,2024,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,2,Active
+ENR0223,STU1059,Ananya Verma,B.Ed Learning Tech,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0224,STU1044,Aarav Patel,B.Ed Learning Tech,2024,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0225,STU1006,Arjun Patel,B.Ed Learning Tech,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0226,STU1018,Rohan Mehta,BBA HR Analytics,2024,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0227,STU1029,Diya Joshi,BBA HR Analytics,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0228,STU1043,Ananya Mehta,BBA HR Analytics,2024,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,2,Active
+ENR0229,STU1028,Rohan Patel,B.Ed Learning Tech,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Withdrawn
+ENR0230,STU1032,Siddharth Gupta,B.Ed Learning Tech,2025,CS310,Data Visualization & BI,Computer Science,3,2026-Spring,1,Active
+ENR0231,STU1033,Meera Verma,BBA HR Analytics,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0232,STU1013,Kabir Verma,B.Ed Learning Tech,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0233,STU1058,Priya Iyer,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0234,STU1050,Ishita Kapoor,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0235,STU1023,Siddharth Mehta,B.Sc Data Science,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0236,STU1056,Arjun Patel,BBA HR Analytics,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Withdrawn
+ENR0237,STU1047,Arjun Gupta,BBA HR Analytics,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0238,STU1053,Meera Patel,B.Sc Data Science,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0239,STU1042,Meera Mehta,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0240,STU1010,Neha Verma,B.Sc Data Science,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0241,STU1016,Vikram Verma,B.Sc Data Science,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0242,STU1007,Priya Iyer,B.Ed Learning Tech,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Withdrawn
+ENR0243,STU1051,Priya Patel,B.Sc Data Science,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0244,STU1017,Kabir Singh,BBA HR Analytics,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0245,STU1059,Ananya Verma,B.Ed Learning Tech,2025,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0246,STU1012,Aarav Kulkarni,BBA HR Analytics,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0247,STU1039,Arjun Gupta,B.Ed Learning Tech,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0248,STU1048,Priya Kapoor,B.Ed Learning Tech,2024,MATH101,Applied Calculus,Mathematics,4,2026-Spring,1,Active
+ENR0249,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0250,STU1006,Arjun Patel,B.Ed Learning Tech,2025,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0251,STU1038,Ishita Sharma,B.Ed Learning Tech,2025,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0252,STU1043,Ananya Mehta,BBA HR Analytics,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0253,STU1010,Neha Verma,B.Sc Data Science,2025,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0254,STU1023,Siddharth Mehta,B.Sc Data Science,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,2,Active
+ENR0255,STU1020,Meera Rao,B.Sc Data Science,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0256,STU1042,Meera Mehta,BBA HR Analytics,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0257,STU1045,Ananya Kulkarni,BBA HR Analytics,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0258,STU1057,Priya Kapoor,B.Sc Data Science,2025,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0259,STU1026,Priya Rao,BBA HR Analytics,2025,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0260,STU1009,Neha Singh,B.Sc Data Science,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0261,STU1039,Arjun Gupta,B.Ed Learning Tech,2024,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0262,STU1046,Arjun Gupta,B.Sc Data Science,2025,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0263,STU1059,Ananya Verma,B.Ed Learning Tech,2025,MATH201,Probability & Statistics,Mathematics,3,2026-Spring,1,Active
+ENR0264,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,2,Active
+ENR0265,STU1007,Priya Iyer,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0266,STU1046,Arjun Gupta,B.Sc Data Science,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0267,STU1055,Ananya Sharma,BBA HR Analytics,2024,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0268,STU1034,Meera Iyer,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Withdrawn
+ENR0269,STU1057,Priya Kapoor,B.Sc Data Science,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0270,STU1008,Aarav Gupta,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0271,STU1019,Siddharth Singh,B.Ed Learning Tech,2024,HR105,Organizational Behavior,HR & Education,3,2026-Spring,2,Active
+ENR0272,STU1006,Arjun Patel,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0273,STU1049,Diya Singh,BBA HR Analytics,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0274,STU1011,Ananya Mehta,BBA HR Analytics,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0275,STU1018,Rohan Mehta,BBA HR Analytics,2024,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0276,STU1029,Diya Joshi,BBA HR Analytics,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0277,STU1033,Meera Verma,BBA HR Analytics,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0278,STU1010,Neha Verma,B.Sc Data Science,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0279,STU1028,Rohan Patel,B.Ed Learning Tech,2025,HR105,Organizational Behavior,HR & Education,3,2026-Spring,1,Active
+ENR0280,STU1017,Kabir Singh,BBA HR Analytics,2025,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0281,STU1048,Priya Kapoor,B.Ed Learning Tech,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0282,STU1002,Priya Patel,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2026-Spring,2,Active
+ENR0283,STU1023,Siddharth Mehta,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0284,STU1051,Priya Patel,B.Sc Data Science,2025,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0285,STU1005,Ananya Patel,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0286,STU1057,Priya Kapoor,B.Sc Data Science,2025,HR210,Training & Development,HR & Education,3,2026-Spring,1,Withdrawn
+ENR0287,STU1016,Vikram Verma,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0288,STU1047,Arjun Gupta,BBA HR Analytics,2025,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0289,STU1043,Ananya Mehta,BBA HR Analytics,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0290,STU1041,Rohan Mehta,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0291,STU1007,Priya Iyer,B.Ed Learning Tech,2025,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0292,STU1038,Ishita Sharma,B.Ed Learning Tech,2025,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0293,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0294,STU1009,Neha Singh,B.Sc Data Science,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Active
+ENR0295,STU1003,Siddharth Kulkarni,B.Ed Learning Tech,2024,HR210,Training & Development,HR & Education,3,2026-Spring,1,Withdrawn
+ENR0296,STU1024,Aarav Mehta,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0297,STU1033,Meera Verma,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2026-Spring,2,Active
+ENR0298,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,2,Active
+ENR0299,STU1048,Priya Kapoor,B.Ed Learning Tech,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0300,STU1044,Aarav Patel,B.Ed Learning Tech,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0301,STU1011,Ananya Mehta,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0302,STU1002,Priya Patel,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0303,STU1010,Neha Verma,B.Sc Data Science,2025,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0304,STU1039,Arjun Gupta,B.Ed Learning Tech,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0305,STU1056,Arjun Patel,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0306,STU1029,Diya Joshi,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2026-Spring,2,Active
+ENR0307,STU1003,Siddharth Kulkarni,B.Ed Learning Tech,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0308,STU1009,Neha Singh,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0309,STU1005,Ananya Patel,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0310,STU1016,Vikram Verma,B.Sc Data Science,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Withdrawn
+ENR0311,STU1042,Meera Mehta,BBA HR Analytics,2024,EDU102,Educational Psychology,HR & Education,3,2026-Spring,1,Active
+ENR0312,STU1060,Neha Nair,BBA HR Analytics,2025,EDU102,Educational Psychology,HR & Education,3,2026-Spring,2,Active
+ENR0313,STU1044,Aarav Patel,B.Ed Learning Tech,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,2,Active
+ENR0314,STU1034,Meera Iyer,B.Ed Learning Tech,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0315,STU1023,Siddharth Mehta,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0316,STU1009,Neha Singh,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0317,STU1054,Diya Rao,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0318,STU1050,Ishita Kapoor,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0319,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Withdrawn
+ENR0320,STU1041,Rohan Mehta,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0321,STU1038,Ishita Sharma,B.Ed Learning Tech,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0322,STU1012,Aarav Kulkarni,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0323,STU1055,Ananya Sharma,BBA HR Analytics,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0324,STU1057,Priya Kapoor,B.Sc Data Science,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0325,STU1028,Rohan Patel,B.Ed Learning Tech,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0326,STU1033,Meera Verma,BBA HR Analytics,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0327,STU1004,Meera Nair,B.Sc Data Science,2024,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0328,STU1008,Aarav Gupta,B.Ed Learning Tech,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,2,Active
+ENR0329,STU1059,Ananya Verma,B.Ed Learning Tech,2025,EDU205,Curriculum Design,HR & Education,3,2026-Spring,1,Active
+ENR0330,STU1047,Arjun Gupta,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0331,STU1021,Rohan Iyer,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0332,STU1013,Kabir Verma,B.Ed Learning Tech,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,2,Active
+ENR0333,STU1049,Diya Singh,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0334,STU1011,Ananya Mehta,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Withdrawn
+ENR0335,STU1032,Siddharth Gupta,B.Ed Learning Tech,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0336,STU1033,Meera Verma,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0337,STU1030,Neha Patel,B.Sc Data Science,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,2,Active
+ENR0338,STU1055,Ananya Sharma,BBA HR Analytics,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0339,STU1020,Meera Rao,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0340,STU1052,Aarav Joshi,B.Ed Learning Tech,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0341,STU1002,Priya Patel,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,2,Active
+ENR0342,STU1006,Arjun Patel,B.Ed Learning Tech,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0343,STU1026,Priya Rao,BBA HR Analytics,2025,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0344,STU1054,Diya Rao,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0345,STU1053,Meera Patel,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0346,STU1016,Vikram Verma,B.Sc Data Science,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0347,STU1014,Siddharth Joshi,BBA HR Analytics,2024,ENG101,Academic Writing,Humanities,2,2026-Spring,1,Active
+ENR0348,STU1011,Ananya Mehta,BBA HR Analytics,2025,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0349,STU1034,Meera Iyer,B.Ed Learning Tech,2025,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0350,STU1041,Rohan Mehta,B.Sc Data Science,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0351,STU1047,Arjun Gupta,BBA HR Analytics,2025,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0352,STU1040,Siddharth Singh,B.Ed Learning Tech,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0353,STU1050,Ishita Kapoor,BBA HR Analytics,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0354,STU1054,Diya Rao,B.Sc Data Science,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0355,STU1025,Ananya Patel,B.Ed Learning Tech,2025,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0356,STU1010,Neha Verma,B.Sc Data Science,2025,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0357,STU1044,Aarav Patel,B.Ed Learning Tech,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0358,STU1016,Vikram Verma,B.Sc Data Science,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0359,STU1003,Siddharth Kulkarni,B.Ed Learning Tech,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0360,STU1037,Ananya Singh,BBA HR Analytics,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Withdrawn
+ENR0361,STU1045,Ananya Kulkarni,BBA HR Analytics,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0362,STU1008,Aarav Gupta,B.Ed Learning Tech,2025,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0363,STU1013,Kabir Verma,B.Ed Learning Tech,2025,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0364,STU1002,Priya Patel,B.Sc Data Science,2024,BUS110,Business Analytics,Management,3,2026-Spring,1,Active
+ENR0365,STU1027,Siddharth Iyer,B.Sc Data Science,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0366,STU1022,Siddharth Kulkarni,B.Ed Learning Tech,2024,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0367,STU1046,Arjun Gupta,B.Sc Data Science,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0368,STU1031,Ananya Sharma,B.Sc Data Science,2024,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0369,STU1007,Priya Iyer,B.Ed Learning Tech,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0370,STU1044,Aarav Patel,B.Ed Learning Tech,2024,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0371,STU1050,Ishita Kapoor,BBA HR Analytics,2024,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0372,STU1009,Neha Singh,B.Sc Data Science,2024,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0373,STU1001,Siddharth Verma,B.Sc Data Science,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0374,STU1036,Siddharth Kapoor,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,2,Active
+ENR0375,STU1011,Ananya Mehta,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0376,STU1060,Neha Nair,BBA HR Analytics,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0377,STU1042,Meera Mehta,BBA HR Analytics,2024,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
+ENR0378,STU1057,Priya Kapoor,B.Sc Data Science,2025,STAT220,Statistical Modeling,Mathematics,4,2026-Spring,1,Active
